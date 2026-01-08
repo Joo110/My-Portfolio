@@ -61,6 +61,28 @@ export function Experience() {
       ],
       technologies: ["ASP.NET 8 ", "C# ","EF Core" ,"PostgreSQL" , "React" , "Docker"],
     },
+     {
+      title: "E-Commerce Platform for Cosmetics",
+      company: "Akhdar",
+      period: "Dec 2025 – Jun 2026",
+      description: [
+        "Built a comprehensive online store for cosmetics, enabling users to browse products, manage orders, and apply",
+        "discounts seamlessly. Integrated robust inventory, payment, and user management systems for a smooth shopping",
+        "experience. Enhanced user engagement with product reviews and dynamic media handling.",
+      ],
+      technologies: ["React.js", "Tailwind CSS", "ASP.NET", "C#", "SQL", "RESTful APIs", "Clean Architecture"],
+    },
+     {
+      title: "ERP System",
+      company: "Akhdar",
+      period: "Oct 2025 – Jun 2025",
+      description: [
+        "    Built a comprehensive ERP system to streamline business operations, including product and inventory",
+        "management, sales and purchase workflows, HR management, accounting, and delegate operations. Enabled",
+        "efficient tracking, reporting, and automation across all organizational processes.",
+      ],
+      technologies: [""],
+    },
     {
       title: "Full-Stack Developer",
       company: "Freelance",
@@ -140,15 +162,15 @@ export function Experience() {
           <h3 className="text-2xl font-semibold text-gray-900 text-center mb-8">Career Highlights</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">2+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">1+</div>
               <div className="text-gray-600">Years of Experience</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">8+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">10+</div>
               <div className="text-gray-600">Major Projects</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">23+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">29+</div>
               <div className="text-gray-600">Courses Completed</div>
             </div>
           </div>

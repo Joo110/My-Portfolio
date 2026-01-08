@@ -6,6 +6,8 @@ import DVLDImage from '../assets/projects/DVLD.jpg';
 import CodeGeneratorImage from '../assets/projects/codeGenerator.jpg';
 import BankImage from '../assets/projects/bank.jpg';
 import HealthCheckImage from '../assets/projects/healthCheck.jpg';
+import basma from '../assets/projects/متجر بصمه.png';
+import erp from '../assets/projects/erp system.png';
 
 interface ProjectItem {
   title: string;
@@ -134,6 +136,26 @@ function ProjectCard({ title, description, image, imageUrl, technologies, liveUr
 
 export function Projects() {
   const projects: ProjectItem[] = [
+     {
+      title: "E-Commerce Platform for Cosmetics",
+      description: "Built a comprehensive online store for cosmetics, enabling users to browse products, manage orders, and applydiscounts seamlessly. Integrated robust inventory, payment, and user management systems for a smooth shoppingexperience. Enhanced user engagement with product reviews and dynamic media handling.",
+      image: "🛍️",
+      imageUrl: basma,
+      technologies: ["React.js", "Tailwind CSS", "ASP.NET", "C#", "SQL", "RESTful APIs", "Clean Architecture"],
+      githubUrl: "https://github.com/Joo110/CosmeticsStore_Front-End.git",
+      githubBackendUrl: "https://github.com/Joo110/CosmeticsStore_Back-End.git",
+      featured: true,
+    },
+     {
+      title: "ERP System",
+      description: "Built a comprehensive ERP system to streamline business operations, including product and inventorymanagement, sales and purchase workflows, HR management, accounting, and delegate operations. Enabledefficient tracking, reporting, and automation across all organizational processes.",
+      image: "🛍️",
+      imageUrl: erp,
+      technologies: [""],
+      githubUrl: "https://github.com/Joo110/el-motakamel-erp-system.git",
+      githubBackendUrl: "",
+      featured: true,
+    },
     {
       title: "ShopyWear - E-commerce Platform",
       description: "A full-featured platform for selling clothes with modern UI, product management, and secure payments. Features: Admin dashboard, product CRUD, shopping cart, authentication, and responsive design.",

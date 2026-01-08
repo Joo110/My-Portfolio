@@ -65,10 +65,10 @@ function CertificationCard({ name, issuer, date, credentialId }: CertificationIt
 export function Education() {
   const education: EducationItem[] = [
     {
-      degree: " Faculty of Physica",
+      degree: "Faculty of SportSciences",
       institution: "Alexandria University",
       period: "Sep 2023 - May 2027",
-      description: " B.Sc. in Physical Education.",
+      description: "B.Sc. in Sport Sciences.",
     },
   ];
 
@@ -111,16 +111,6 @@ export function Education() {
     {
       name: "C# & Database Connectivity",
       issuer: "Programming Advices",
-      date: ""
-    },
-    {
-      name: "Inspiring and Motivating Individuals",
-      issuer: "University of Michigan",
-      date: ""
-    },
-    {
-      name: "Speaking to persuade: Motivating audiences with solid arguments and moving language",
-      issuer: "University of Washington",
       date: ""
     }
   ];

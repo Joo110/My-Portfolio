@@ -55,11 +55,11 @@ export function Hero() {
           {/* Quick Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 max-w-2xl mx-auto animate-fade-in-up delay-600">
             <div className="text-center transform hover:scale-110 transition-all duration-300">
-              <div className="text-3xl font-bold text-blue-600 animate-bounce-subtle">2+</div>
+              <div className="text-3xl font-bold text-blue-600 animate-bounce-subtle">1+</div>
               <div className="text-gray-600">Years Experience</div>
             </div>
             <div className="text-center transform hover:scale-110 transition-all duration-300">
-              <div className="text-3xl font-bold text-blue-600 animate-bounce-subtle delay-100">8+</div>
+              <div className="text-3xl font-bold text-blue-600 animate-bounce-subtle delay-100">10+</div>
               <div className="text-gray-600">Projects Completed</div>
             </div>
             <div className="text-center transform hover:scale-110 transition-all duration-300">
@@ -67,7 +67,7 @@ export function Hero() {
               <div className="text-gray-600">Technologies</div>
             </div>
             <div className="text-center transform hover:scale-110 transition-all duration-300">
-              <div className="text-3xl font-bold text-blue-600 animate-bounce-subtle delay-300">23+</div>
+              <div className="text-3xl font-bold text-blue-600 animate-bounce-subtle delay-300">29+</div>
               <div className="text-gray-600">Courses Completed</div>
             </div>
           </div>

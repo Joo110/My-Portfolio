@@ -53,7 +53,7 @@ export function About() {
 
             <p className="text-gray-600 leading-relaxed animate-fade-in-up delay-500">
               My experience ranges from building desktop applications with .NET WinForms to modern web applications with React and ASP.NET Core.
-              Recently completed my full-stack E-Commerce Platform project and have finished over 23 courses in algorithms and problem-solving,
+              Recently completed my full-stack E-Commerce Platform project and have finished over 29 courses in algorithms and problem-solving,
              always striving to improve my technical skills and stay current with industry best practices.
             </p>
 
