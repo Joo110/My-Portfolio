@@ -8,6 +8,9 @@ import BankImage from '../assets/projects/bank.jpg';
 import HealthCheckImage from '../assets/projects/healthCheck.jpg';
 import basma from '../assets/projects/متجر بصمه.png';
 import erp from '../assets/projects/erp system.png';
+import center from '../assets/projects/center.jpg';
+import resturant from '../assets/projects/resturant.png';
+
 
 interface ProjectItem {
   title: string;
@@ -136,6 +139,16 @@ function ProjectCard({ title, description, image, imageUrl, technologies, liveUr
 
 export function Projects() {
   const projects: ProjectItem[] = [
+      {
+      title: "Education Center Management System",
+      description: "Built a full-stack Education Center Management System using ASP.NET Core, React.js, Entity Framework Core, and SQL Server to manage 500+ students, instructors, exams, attendance, payments, and branch operations. Developed RESTful APIs, role-based authorization, reporting dashboards, and automated financial and attendance tracking features, improving workflow efficiency and centralized system management.",
+      image: "🛍️",
+      imageUrl: center,
+      technologies: ["React.js", "Tailwind CSS", "ASP.NET", "C#", "SQL", "RESTful APIs", "Clean Architecture"],
+      githubUrl: "https://zyntra-center-front-end-yums.vercel.app/",
+      githubBackendUrl: "https://zyntra-center-front-end-yums.vercel.app/",
+      featured: true,
+    },
      {
       title: "E-Commerce Platform for Cosmetics",
       description: "Built a comprehensive online store for cosmetics, enabling users to browse products, manage orders, and applydiscounts seamlessly. Integrated robust inventory, payment, and user management systems for a smooth shoppingexperience. Enhanced user engagement with product reviews and dynamic media handling.",
@@ -156,6 +169,16 @@ export function Projects() {
       githubBackendUrl: "",
       featured: true,
     },
+        {
+  title: "Restaurant System",
+  description: "Built a full-stack Restaurant Management System using React.js, Tailwind CSS, ASP.NET Core, Entity Framework Core, and SQL Server to manage orders, menu items, table reservations, customers, staff, and billing operations. The system includes real-time order tracking, role-based access control, kitchen workflow management, and automated invoicing, improving restaurant efficiency and overall service quality.",
+  image: "🍽️",
+  imageUrl: resturant,
+  technologies: ["React.js", "Tailwind CSS"],
+  githubUrl: "https://restaurant-system-two-eta.vercel.app/",
+  githubBackendUrl: "https://restaurant-system-two-eta.vercel.app/",
+  featured: true,
+},
     {
       title: "ShopyWear - E-commerce Platform",
       description: "A full-featured platform for selling clothes with modern UI, product management, and secure payments. Features: Admin dashboard, product CRUD, shopping cart, authentication, and responsive design.",

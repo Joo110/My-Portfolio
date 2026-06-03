@@ -166,7 +166,7 @@ export function Experience() {
               <div className="text-gray-600">Years of Experience</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">10+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">12+</div>
               <div className="text-gray-600">Major Projects</div>
             </div>
             <div>
