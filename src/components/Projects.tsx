@@ -10,6 +10,7 @@ import basma from '../assets/projects/متجر بصمه.png';
 import erp from '../assets/projects/erp system.png';
 import center from '../assets/projects/center.jpg';
 import resturant from '../assets/projects/resturant.png';
+import Bueaty from '../assets/projects/Bueaty.png';
 
 
 interface ProjectItem {
@@ -169,6 +170,16 @@ export function Projects() {
       githubBackendUrl: "",
       featured: true,
     },
+    {
+  title: "Beauty & Pharmacy E-Commerce Platform",
+  description: "Built a comprehensive e-commerce platform for beauty, pharmacy, and personal care products, enabling users to browse products across multiple categories, manage shopping carts, and complete purchases seamlessly. Integrated secure authentication, product and category management, responsive design, and RESTful APIs to deliver a fast, scalable, and user-friendly shopping experience.",
+  image: "🛍️",
+  imageUrl: Bueaty,
+  technologies: ["React.js", "Tailwind CSS", "ASP.NET", "C#", "SQL", "RESTful APIs", "Clean Architecture"],
+  githubUrl: "https://beauty-platform-front-end-xawv.vercel.app/",
+  githubBackendUrl: "",
+  featured: true,
+},
         {
   title: "Restaurant System",
   description: "Built a full-stack Restaurant Management System using React.js, Tailwind CSS, ASP.NET Core, Entity Framework Core, and SQL Server to manage orders, menu items, table reservations, customers, staff, and billing operations. The system includes real-time order tracking, role-based access control, kitchen workflow management, and automated invoicing, improving restaurant efficiency and overall service quality.",

@@ -51,6 +51,27 @@ function ExperienceCard({ title, company, period, description, technologies, isF
 export function Experience() {
   const experiences: ExperienceItem[] = [
     {
+  title: "Full-Stack Developer",
+  company: "Akhdar",
+  period: "Oct 2025 - Present",
+  description: [
+    "Contributed to full-stack development using ASP.NET Core, React.js, and SQL Server in a production Agile environment.",
+    "Implemented 15+ feature enhancements across frontend and backend modules.",
+    "Resolved critical bugs, improving API responsiveness, system stability, and frontend performance.",
+    "Collaborated with cross-functional teams to deliver scalable, maintainable, and high-quality software solutions.",
+  ],
+  technologies: [
+    "ASP.NET Core",
+    "C#",
+    "React.js",
+    "TypeScript",
+    "SQL Server",
+    "Entity Framework Core",
+    "RESTful APIs",
+    "Git",
+  ],
+},
+    {
       title: "Mijas – Membership Management System (Remote)",
       company: "Mijas (Remote - Jorden)",
       period: "Apr 2025 – Jun 2025",
@@ -60,28 +81,6 @@ export function Experience() {
         "Integrated email notifications and secure authentication with JWT & Keycloak",
       ],
       technologies: ["ASP.NET 8 ", "C# ","EF Core" ,"PostgreSQL" , "React" , "Docker"],
-    },
-     {
-      title: "E-Commerce Platform for Cosmetics",
-      company: "Akhdar",
-      period: "Dec 2025 – Jun 2026",
-      description: [
-        "Built a comprehensive online store for cosmetics, enabling users to browse products, manage orders, and apply",
-        "discounts seamlessly. Integrated robust inventory, payment, and user management systems for a smooth shopping",
-        "experience. Enhanced user engagement with product reviews and dynamic media handling.",
-      ],
-      technologies: ["React.js", "Tailwind CSS", "ASP.NET", "C#", "SQL", "RESTful APIs", "Clean Architecture"],
-    },
-     {
-      title: "ERP System",
-      company: "Akhdar",
-      period: "Oct 2025 – Jun 2025",
-      description: [
-        "    Built a comprehensive ERP system to streamline business operations, including product and inventory",
-        "management, sales and purchase workflows, HR management, accounting, and delegate operations. Enabled",
-        "efficient tracking, reporting, and automation across all organizational processes.",
-      ],
-      technologies: [""],
     },
     {
       title: "Full-Stack Developer",
@@ -166,7 +165,7 @@ export function Experience() {
               <div className="text-gray-600">Years of Experience</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">12+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">13+</div>
               <div className="text-gray-600">Major Projects</div>
             </div>
             <div>
