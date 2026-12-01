@@ -11,6 +11,8 @@ import erp from '../assets/projects/erp system.png';
 import center from '../assets/projects/center.jpg';
 import resturant from '../assets/projects/resturant.png';
 import Bueaty from '../assets/projects/Bueaty.png';
+import topexDashboard from '../assets/projects/topex-Dashboard.png';
+import topexERP from '../assets/projects/topex-ERP.png';
 
 
 interface ProjectItem {
@@ -140,6 +142,22 @@ function ProjectCard({ title, description, image, imageUrl, technologies, liveUr
 
 export function Projects() {
   const projects: ProjectItem[] = [
+    {
+      title: "TopEx ERP System",
+      description: "An ERP system designed to organize and manage business operations in one centralized platform, with a responsive web interface, structured data management, and back-end APIs that support daily workflows.",
+      image: "🏢",
+      imageUrl: topexERP,
+      technologies: ["React.js", "ASP.NET", "C#", "SQL Server", "RESTful APIs"],
+      featured: true,
+    },
+    {
+      title: "TopEx Dashboard",
+      description: "An interactive admin dashboard that presents key business data in a clear and organized way, helping users monitor activity and manage information through a responsive, user-friendly interface.",
+      image: "📊",
+      imageUrl: topexDashboard,
+      technologies: ["React.js", "ASP.NET", "C#", "SQL Server", "RESTful APIs"],
+      featured: true,
+    },
       {
       title: "Education Center Management System",
       description: "Built a full-stack Education Center Management System using ASP.NET Core, React.js, Entity Framework Core, and SQL Server to manage 500+ students, instructors, exams, attendance, payments, and branch operations. Developed RESTful APIs, role-based authorization, reporting dashboards, and automated financial and attendance tracking features, improving workflow efficiency and centralized system management.",

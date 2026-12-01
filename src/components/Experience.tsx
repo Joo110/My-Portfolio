@@ -5,9 +5,11 @@ interface ExperienceItem {
   description: string[];
   technologies: string[];
   isFreelance?: boolean;
+  employmentType?: string;
+  location?: string;
 }
 
-function ExperienceCard({ title, company, period, description, technologies, isFreelance }: ExperienceItem) {
+function ExperienceCard({ title, company, period, description, technologies, isFreelance, employmentType, location }: ExperienceItem) {
   return (
     <div className="bg-white rounded-lg shadow-sm border border-gray-100 p-6 hover:shadow-lg transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 animate-fade-in-up">
       <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
@@ -21,10 +23,15 @@ function ExperienceCard({ title, company, period, description, technologies, isF
               </span>
             )}
           </div>
+          {(employmentType || location) && (
+            <p className="text-gray-500 text-sm mt-1">
+              {[employmentType, location].filter(Boolean).join(" · ")}
+            </p>
+          )}
         </div>
         <span className="text-gray-500 text-sm mt-2 md:mt-0 bg-gray-100 px-2 py-1 rounded-full">{period}</span>
       </div>
-      
+
       <ul className="space-y-2 mb-4">
         {description.map((item, index) => (
           <li key={index} className={`flex items-start space-x-2 animate-fade-in-up delay-${200 + index * 100}`}>
@@ -33,7 +40,7 @@ function ExperienceCard({ title, company, period, description, technologies, isF
           </li>
         ))}
       </ul>
-      
+
       <div className="flex flex-wrap gap-2">
         {technologies.map((tech, index) => (
           <span
@@ -49,38 +56,57 @@ function ExperienceCard({ title, company, period, description, technologies, isF
 }
 
 export function Experience() {
+  // Ordered from newest to oldest
   const experiences: ExperienceItem[] = [
     {
-  title: "Full-Stack Developer",
-  company: "Akhdar",
-  period: "Oct 2025 - Present",
-  description: [
-    "Contributed to full-stack development using ASP.NET Core, React.js, and SQL Server in a production Agile environment.",
-    "Implemented 15+ feature enhancements across frontend and backend modules.",
-    "Resolved critical bugs, improving API responsiveness, system stability, and frontend performance.",
-    "Collaborated with cross-functional teams to deliver scalable, maintainable, and high-quality software solutions.",
-  ],
-  technologies: [
-    "ASP.NET Core",
-    "C#",
-    "React.js",
-    "TypeScript",
-    "SQL Server",
-    "Entity Framework Core",
-    "RESTful APIs",
-    "Git",
-  ],
-},
-    {
-      title: "Mijas – Membership Management System (Remote)",
-      company: "Mijas (Remote - Jorden)",
-      period: "Apr 2025 – Jun 2025",
+      title: "Full Stack Developer",
+      company: "TopEx Solutions",
+      period: "Oct 2026 - Present",
+      employmentType: "Full-time",
+      location: "Alexandria, Egypt (On-site)",
       description: [
-        "Collaborated with a development team to build and deploy a Membership Management System",
-        "Delivered key features: admin/member management, subscription tracking, and automated renewals",
-        "Integrated email notifications and secure authentication with JWT & Keycloak",
+        "Working as a Full Stack Developer, building and maintaining web applications across front end and back end",
+        "Developing back-end services and APIs with ASP.NET",
+        "Building responsive user interfaces with React.js",
+        "Designing and querying databases with Microsoft SQL Server",
       ],
-      technologies: ["ASP.NET 8 ", "C# ","EF Core" ,"PostgreSQL" , "React" , "Docker"],
+      technologies: ["ASP.NET", "C#", "React.js", "Microsoft SQL Server"],
+    },
+    {
+      title: "Full Stack Developer",
+      company: "Akhdar",
+      period: "Oct 2025 - Sep 2026",
+      employmentType: "Full-time",
+      location: "Mansoura, Dakahlia, Egypt (Hybrid)",
+      description: [
+        "Worked as a Full Stack Developer, contributing to both front-end and back-end development",
+        "Developed back-end features and APIs with ASP.NET",
+        "Built responsive and reusable user interface components with React.js",
+        "Collaborated with the team to deliver new features, fix bugs, and improve performance",
+      ],
+      technologies: ["ASP.NET", "C#", "React.js"],
+    },
+    {
+      title: "Full-Stack Developer",
+      company: "Freelance",
+      period: "Dec 2025 - Present",
+      isFreelance: true,
+      description: [
+        "A comprehensive platform for displaying economic news, stock prices, currencies, and precious metals, along with financial market analysis and personalized user alerts.",
+        "The system includes modules for user management, investment portfolios, alerts, news, sectors, companies, stock exchanges, and stock performance analysis.",
+      ],
+      technologies: ["React.js", "Next.js", "Tailwind CSS", "JavaScript", "ASP.NET Web API", "RESTful APIs", "Entity Framework Core", "C#", "SQL Server", "LINQ", "N-Tier Architecture"],
+    },
+    {
+      title: "Full-Stack Developer - E-Commerce Clothes Store",
+      company: "Freelance",
+      period: "Sep 2025",
+      isFreelance: true,
+      description: [
+        "A full-featured platform for selling clothes with modern UI, product management, and secure payments.",
+        "Features: Admin dashboard, product CRUD, shopping cart, authentication, and responsive design.",
+      ],
+      technologies: ["Tailwind CSS", ".NET", "Next.js", "SQL Server"],
     },
     {
       title: "Full-Stack Developer",
@@ -88,19 +114,20 @@ export function Experience() {
       period: "Jun 2025 - Present",
       isFreelance: true,
       description: [
-        " Developed and delivered custom software solutions for clients as a freelance developer.",
+        "Developed and delivered custom software solutions for clients as a freelance developer.",
       ],
       technologies: [".NET", "C#", "SQL Server", "Custom Solutions"],
     },
     {
-      title: "Full-Stack Developer -  E-Commerce-Clothes-Store",
-      company: "Freelance",
-      period: "Sep 2025 - Sep 2025",
+      title: "Mijas – Membership Management System (Remote)",
+      company: "Mijas (Remote - Jordan)",
+      period: "Apr 2025 – Jun 2025",
       description: [
-        "A full-featured platform for selling clothes with modern UI, product management, and secure payments.",
-        " Features: Admin dashboard, product CRUD, shopping cart, authentication, and responsive design.",
+        "Collaborated with a development team to build and deploy a Membership Management System",
+        "Delivered key features: admin/member management, subscription tracking, and automated renewals",
+        "Integrated email notifications and secure authentication with JWT & Keycloak",
       ],
-      technologies: ["Tailwind CSS",".NET", "Next.js", "SQL Server"],
+      technologies: ["ASP.NET 8", "C#", "EF Core", "PostgreSQL", "React", "Docker"],
     },
     {
       title: "Full-Stack Developer",
@@ -113,17 +140,6 @@ export function Experience() {
         "Improved code readability and maintainability through clean coding practices",
       ],
       technologies: ["C#", "C++", "OOP", "Algorithms", "Problem Solving", "Version Control"],
-    },
-    {
-      title: "Full-Stack Developer",
-      company: "freelacne",
-      period: "Dec 2025 - present",
-      description: [
-        "A comprehensive platform for displaying economic news, stock prices, currencies, and precious metals, along",
-        "with financial market analysis and personalized user alerts. The system includes modules for user management,",
-        "investment portfolios, alerts, news, sectors, companies, stock exchanges, and stock performance analysis",
-      ],
-      technologies: ["React.js", "Next.js", "Tailwind CSS", "JavaScript", "ASP.NET Web API", "RESTful APIs", "Entity Framework Core","C#", "SQL Server", "LINQ", "N-Tier Architecture"],
     },
   ];
 
@@ -140,13 +156,13 @@ export function Experience() {
         <div className="relative">
           {/* Timeline line */}
           <div className="hidden md:block absolute left-1/2 transform -translate-x-px h-full w-0.5 bg-gradient-to-b from-blue-500 via-indigo-500 to-purple-500 animate-pulse"></div>
-          
+
           <div className="space-y-8">
             {experiences.map((experience, index) => (
               <div key={index} className={`relative animate-fade-in-up delay-${200 + index * 100}`}>
                 {/* Timeline dot */}
                 <div className="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-600 rounded-full border-4 border-white shadow-lg hover:bg-indigo-600 transition-colors duration-300 animate-pulse"></div>
-                
+
                 {/* Content */}
                 <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:pr-8' : 'md:ml-auto md:pl-8'}`}>
                   <ExperienceCard {...experience} />
@@ -161,15 +177,15 @@ export function Experience() {
           <h3 className="text-2xl font-semibold text-gray-900 text-center mb-8">Career Highlights</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">1+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">2+</div>
               <div className="text-gray-600">Years of Experience</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">13+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">15+</div>
               <div className="text-gray-600">Major Projects</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">29+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">23+</div>
               <div className="text-gray-600">Courses Completed</div>
             </div>
           </div>
